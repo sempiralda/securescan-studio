@@ -9,3 +9,6 @@ El visor usa proyección 3D esquemática en Canvas, distribución automática de
 
 ## Vision
 Nuevo render arquitectónico por proyección 3D en Canvas, mobiliario procedural, materiales, cuadrícula, iluminación estilizada, modo noche y recorrido automático. No es WebGL ni un gemelo medido; las zonas son ilustrativas. No introducir datos identificativos en dispositivos compartidos. El despliegue no requiere servidor ni dependencias. El modo offline requiere una primera visita HTTPS exitosa.
+
+## Ultimate: motor WebGL
+Carga Three.js 0.160.1 desde jsDelivr. Necesita conexión para la primera carga del motor y un navegador compatible con WebGL; si falla conserva el visor Canvas anterior. No se garantiza el motor WebGL offline. Los modelos son procedurales, no fotorrealistas ni escaneos reales. La selección de estancia en modo WebGL se realiza desde la lista. Las coberturas son ilustrativas. No introducir datos identificativos de clientes en demostraciones públicas. Publicar los archivos en la raíz de GitHub Pages.
