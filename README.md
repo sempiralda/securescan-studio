@@ -1,1 +1,8 @@
-# securescan-studio
+# SecureScan Studio
+Prototipo independiente de auditoría visual y propuesta comercial. No afiliado a Verisure.
+## Publicación
+Subir todos los archivos de esta carpeta a la raíz de un repositorio GitHub. Settings > Pages > Deploy from a branch > main / (root) > Save.
+## Uso
+Añadir estancias, indicar accesos, guardar situación inicial, generar propuesta y ajustar dispositivos. Abrir modo cliente o imprimir informe. Exportar JSON para guardar una copia; importar para recuperar el proyecto.
+## Límites
+El visor usa proyección 3D esquemática en Canvas, distribución automática de habitaciones y reglas orientativas. No representa mediciones reales, cobertura certificada ni IA entrenada. Precios editables de ejemplo. Validar siempre sobre el terreno. Los datos se guardan en el navegador sin cifrado; usar datos ficticios en demostraciones y evitar compartir planos privados. PWA offline tras una primera carga HTTPS correcta; instalación depende del navegador.
