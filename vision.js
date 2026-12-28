@@ -28,5 +28,5 @@ function draw(){
  for(const [i,r] of L.entries()){let q=P(r.x+r.w/2,r.y+r.d/2,1.25);ctx.font='600 11px system-ui';let label=r.name+' · '+(r.w*r.d).toFixed(0)+' m²';let tw=ctx.measureText(label).width;ctx.fillStyle='#0a1525e8';ctx.beginPath();ctx.roundRect(q[0]-tw/2-9,q[1]-12,tw+18,24,7);ctx.fill();ctx.fillStyle=i===selected?'#64f8d2':'#e6f1f5';ctx.textAlign='center';ctx.fillText(label,q[0],q[1]+4);if(r.motion&&show){let a=P(r.x+.21,r.y+.21,1.15);ctx.shadowBlur=15;ctx.shadowColor='#36ffc7';ctx.fillStyle='#64ffce';ctx.beginPath();ctx.arc(...a,4,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0}}
  ctx.textAlign='left';ctx.font='10px system-ui';ctx.fillStyle='#8baab9';ctx.fillText('SECURESCAN / MODELO ARQUITECTÓNICO',15,22);ctx.fillText('SIMULACIÓN ORIENTATIVA · NO CERTIFICADA',15,H-15);
 }
-function animate(){if(!cinematic)return;angle+=.004;draw();frame=requestAnimationFrame(animate)}
+function animate(){if(!cinematic)return;angle+=.004;if($('webgl').hidden)draw();frame=requestAnimationFrame(animate)}
 $('night').onclick=()=>{night=!night;$('night').textContent=night?'☀ Día':'☾ Noche';draw()};$('cinema').onclick=()=>{cinematic=!cinematic;$('cinema').textContent=cinematic?'Pausar recorrido':'▶ Recorrido';if(cinematic)animate();else cancelAnimationFrame(frame)};
